@@ -19,14 +19,11 @@ Logic Explanation for the class LeCrueset_OrderReviewTool_Model_Observer:
 The customer will fill up the review form and submit it. The posted data will be entered to a new table which will hold the customer reviews. Did not have time to implement that table. Was thinking maybe to use an existing Magento feature. 
 
 ## The Reviews will sit as pending in the back-office where admins will be able to accept or discard
-### 1.Did not have time to implement it,
-I was thinking to imitate Magento basic feature for viewing the customer reviews where
- the administrator can confirm or not
- Under The admin panel:
+### 1.Imitate Magento basic feature for viewing the customer reviews where
+ the administrator can confirm or not Under The admin panel:
 Catalog->Reviews And Ratings->Pending Reviews
-
+->not implemented
 ## Add a view to the module that shows approved reviews randomly.
-### 1.Did not have time to implement it,
-Should that view be in the back-end or front-end?
-
- 
+### 1.Imitate the Magento functionality for viewing the reviews randomly as in 
+Catalog->Reviews And Ratings->Pending Reviews
+->not implemented

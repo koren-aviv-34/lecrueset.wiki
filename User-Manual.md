@@ -2,9 +2,9 @@ User Manual for the Le Crueset Magento Order Review Module.
 
 The file of the module is app.zip it contains only the files which are used for the module,
 in the structure for Magento.
-config.xml
-observer.php
-LeCrueset_OrderReviewTool.xml
+### config.xml
+### observer.php
+### LeCrueset_OrderReviewTool.xml
 
 # This user manual explains the module which deals with the creation of Customers Reviews for Orders which were created before a specified interval of days. The module structure is as follows:
 

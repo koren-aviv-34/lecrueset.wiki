@@ -16,14 +16,14 @@ Logic Explanation for the class LeCrueset_OrderReviewTool_Model_Observer:
 ### 3.Filter all the orders with the created_date older than the variable $orderDateXDaysAgo 
 ### 4.Loop on all the matched orders
 ### 5.Send an email to those Customers, with a link to a page in the store which contains the Review Form
-The customer will fill up the review form and submit it. The posted data will be entered to a new table which will hold the customer reviews. Not implemented, imitate the magnto feature for the product review. 
-
+The customer will fill up the review form and submit it. The posted data will be entered to a new table which will hold the customer reviews. Imitate the magnto feature for the product review. 
+->Short of time so not implemented
 ## The Reviews will sit as pending in the back-office where admins will be able to accept or discard
 ### 1.Imitate Magento basic feature for viewing the customer reviews where
  the administrator can confirm or not Under The admin panel:
 Catalog->Reviews And Ratings->Pending Reviews
-->not implemented
+->Short of time so not implemented
 ## Add a view to the module that shows approved reviews randomly.
 ### 1.Imitate the Magento functionality for viewing the reviews randomly as in 
 Catalog->Reviews And Ratings->Pending Reviews
-->not implemented
+->Short of time so not implemented

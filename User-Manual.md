@@ -17,5 +17,6 @@ The admin panel:
 Catalog->Reviews And Ratings->Pending Reviews
 
 ## Add a view to the module that shows approved reviews randomly.
+### 1.Use Magento basic feature for viewing Reviews of products
 
  

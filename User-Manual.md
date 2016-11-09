@@ -1,4 +1,5 @@
-Order Customer Review User Manual.
+User Manual for the Le Crueset Magento Order Review Module.
+
 # This user manual explains the module which deals with the creation of Customers Reviews for Orders which were created before a specified interval of days. The module structure is as follows:
 
 ## The module will send an email to those customers who completed an order after X days (this interval can be defined in the back-office).

@@ -3,6 +3,8 @@ Order Customer Review User Manual.
 
 ## The module will send an email to those customers who completed an order after X days (this interval can be defined in the back-office).
 Logic Explanation:
-### 1.The module will read an interval which is defined in the back-office and place it in the variable $orderInterval.
-### 2.Next it will calculate the matching date
-### 3. 
+### 1.Read an interval which is defined in the back-office(Admin->System->Configuration tab) and place it in the variable $orderInterval.
+### 2.Calculate the matching date and place it in the variable $orderDateXDaysAgo
+### 3.Filter all the orders with the created_date older than the variable $orderDateXDaysAgo 
+### 4.Loop on all the matched orders
+### 5. 

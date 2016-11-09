@@ -11,7 +11,7 @@ Logic Explanation:
 The customer will fill up the review form and submit it.
 
 ## The Reviews will sit as pending in the back-office where admins will be able to accept or discard
-### 1.Use Magento basic feature for reviewing the customer reviews where the administrator can confirm or not
+### 1.Use Magento basic feature for viewing the customer reviews where the administrator can confirm or not
  Under 
 The admin panel:
 Catalog->Reviews And Ratings->Pending Reviews

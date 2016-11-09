@@ -7,5 +7,5 @@ Logic Explanation:
 ### 2.Calculate the matching date and place it in the variable $orderDateXDaysAgo
 ### 3.Filter all the orders with the created_date older than the variable $orderDateXDaysAgo 
 ### 4.Loop on all the matched orders
-### 5.Send an email to those Customers email with a link to a page in the store which contains the Review Form
+### 5.Send an email to those Customers, with a link to a page in the store which contains the Review Form
  

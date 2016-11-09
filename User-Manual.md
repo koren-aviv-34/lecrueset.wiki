@@ -9,7 +9,8 @@ in the structure for Magento.
 # This user manual explains the module which deals with the creation of Customers Reviews for Orders which were created before a specified interval of days. The module structure is as follows:
 
 ## The module will send an email to those customers who completed an order after X days (this interval can be defined in the back-office).
-Logic Explanation:
+Logic Explanation for the class LeCrueset_OrderReviewTool_Model_Observer:
+
 ### 1.Read an interval which is defined in the back-office(Admin->System->Configuration tab) and place it in the variable $orderInterval.
 ### 2.Calculate the matching date and place it in the variable $orderDateXDaysAgo
 ### 3.Filter all the orders with the created_date older than the variable $orderDateXDaysAgo 
